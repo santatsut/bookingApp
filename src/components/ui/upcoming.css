@@ -1,0 +1,40 @@
+.upcoming-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 5em;
+    height: 100%;
+}
+
+.upcoming-container h2 {
+    display: flex;
+    position: relative;
+    top: 0;
+    color: var(--light-color-font);
+}
+
+.booking-card {
+    list-style: none;
+    background-color: rgb(28, 28, 29);
+    border: 1px solid whitesmoke;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 10px 0;
+    width: 500px;
+    box-sizing: border-box;
+    color: var(--light-color-font);
+    display: flex;
+    justify-content: space-between;
+}
+
+.trashButton {
+    justify-self: center;
+    align-self: center;
+    margin: auto 0;
+    padding: 8px;
+}
+
+.trashButton:hover {
+    background-color: red;
+    border: none;
+}

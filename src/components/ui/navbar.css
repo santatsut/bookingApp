@@ -1,0 +1,24 @@
+.navbar {
+    display: flex;
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--background-color);
+    color: var(--light-color-font);
+    position: relative;
+    border-bottom: 1px solid var(--light-color-font);
+    width: 100vw;
+}
+
+.navbar h1 {
+    margin-left: 2em;
+    font-size: 1.5em;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5em;
+    margin-right: 2em;
+    cursor: pointer;
+}

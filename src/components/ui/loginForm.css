@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: var(--background-color);
+    color: var(--light-color-font);
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 25vw;
+    background: var(--background-color);
+    padding: 0 15px 50px 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    color: var(--light-color-font);
+    z-index: 1000;
+}
+.formNavbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.activeButton {
+    background-color: gray;
+    border: none;
+}
+
+.close-button {
+    align-self: flex-end;
+    background: transparent;
+    border: none;
+    font-size: 1em;
+    cursor: pointer;
+    align-self: flex-start;
+    color: var(--light-color-font);
+    z-index: 10000;
+}
+
+.form-container {
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+.form-container label {
+    align-self: flex-start;
+    margin-left: 10%;
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+
+.form-container input{
+    width: 75%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid var(--light-color-font);
+    background-color: transparent;
+    color: var(--light-color-font);
+    margin-bottom: 2em;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+}
+
+#cancel-button {
+    background-color: transparent;
+    color: var(--light-color-font);
+    border: 1px solid var(--light-color-font);
+    padding: 10px 20px;
+    border-radius: 5px;
+    width: 50%;
+    cursor: pointer;
+}
+
+.form-container button {
+    align-self: flex-start;
+    background-color: var(--light-blue);
+    color: var(--light-color-font);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    width: 48%;
+    cursor: pointer;
+}
